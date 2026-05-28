@@ -11,4 +11,14 @@
              remote="lineage"
              sync-j="4" />
 
+    <project name="ZenkaiOS/vendor_zenkai"
+             path="vendor/zenkai"
+             remote="github"
+             revision="lineage-23.2" />
+
+    <project name="ZenkaiOS/packages_apps_Launcher"
+             path="packages/apps/Launcher"
+             remote="github"
+             revision="lineage-23.2" />
+
 </manifest>
